@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:2EE6D6&height=90&section=header" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=700&color=2EE6D6&center=true&vCenter=true&width=480&height=32&lines=Penetration+Tester+%26+Red+Teamer;Breaking+systems+to+secure+them." alt="Penetration Tester and Red Teamer. Breaking systems to secure them." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=1500&pause=500&color=2EE6D6&center=true&vCenter=true&width=480&height=32&lines=%237%3Cx%249%26%7B%25%3F2%3E~%5E%231%5B%3D%2A4%2F%7D%24%26;Penetration+Tester+%26+Red+Teamer;%26%24%7D3~%23%3C0%5E%25%3D%2A9%5B%3F%3E1%7B%24%23%267%2F%2B;Breaking+systems+to+secure+them." alt="Penetration Tester and Red Teamer. Breaking systems to secure them." />
 
 </div>
 
