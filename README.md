@@ -1,8 +1,8 @@
 <div align="center">
-<br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0F766E,100:2EE6D6&height=50&section=header" width="100%" alt="" />
-<img src="./glitch.svg" alt="Pentester and Red Teamer. Breaking systems to secure them." />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:2EE6D6&height=90&section=header" width="100%" alt="" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=700&color=2EE6D6&center=true&vCenter=true&width=480&height=32&lines=Penetration+Tester+%26+Red+Teamer;Breaking+systems+to+secure+them." alt="Penetration Tester and Red Teamer. Breaking systems to secure them." />
 
 </div>
 
