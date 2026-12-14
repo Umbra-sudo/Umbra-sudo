@@ -1,16 +1,33 @@
-## Hi there 👋
+<div align="center">
+<br><br>
 
-<!--
-**Umbra-sudo/Umbra-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0F766E,100:2EE6D6&height=50&section=header" width="100%" alt="" />
 
-Here are some ideas to get you started:
+<img src="./glitch.svg" alt="Pentester and Red Teamer. Breaking systems to secure them." />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+### 🙋 Who am I?
+**I find security weak spots before attackers do.** Pentester & Red Teamer from Pune, and a Computer Science graduate (Bharati Vidyapeeth, 2026).
+
+- 🏦 6-month cybersecurity internship at MVLCO: security checks for clients, including banks
+- ✅ Cleared Round 1 of the practical exam by CERT-In (India’s national cyber security agency), as part of MVLCO’s team
+- 📝 Write reports that both technical and non-technical people can act on
+
+### 🔭 What am I working on?
+- 🛠️ Writing my own [scripts](https://github.com/Tirth-git) to get work done faster
+- 🚩 Sharpening my skills through Capture The Flag (CTF) hacking challenges
+
+### 🧰 What tools do I use?
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+
+### 📫 How to reach me?
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tirth-sharma-a146322a0)
+[![Email](https://img.shields.io/badge/Email-Contact-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tirthsharma2204@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View-2EE6D6?style=for-the-badge)](https://my-portfolio-theta-three-71.vercel.app/)
