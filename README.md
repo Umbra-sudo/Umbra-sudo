@@ -2,7 +2,6 @@
 <br><br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0F766E,100:2EE6D6&height=50&section=header" width="100%" alt="" />
-
 <img src="./glitch.svg" alt="Pentester and Red Teamer. Breaking systems to secure them." />
 
 </div>
